@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Usuarios API</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h2>Usuarios</h2>
+  <table id="tablaUsuarios">
+    <thead>
+      <tr>
+        <th></th>
+        <th>ID</th>
+        <th>Nombre</th>
+        <th>Email</th>
+        <th>Telefono</th>
+      </tr>
+    </thead>
+    <tbody></tbody>
+  </table>
+  <button id="btnEditar" disabled>Editar</button>
+
+  <form id="formulario">
+    <h3>Editar Usuario</h3>
+    <label>Nombre:
+      <input type="text" id="nombre" pattern="[A-Za-zAEIUOaeiouNn ]+" required>
+    </label><br><br>
+    <label>Email:
+      <input type="email" id="email" required>
+    </label><br><br>
+    <label>Telefono:
+      <input type="text" id="telefono" pattern="[0-9]+" maxlength="14" required>
+    </label><br><br>
+    <label>Calle:
+      <input type="text" id="calle" pattern="[A-Za-z0-9AEIUOaeiouNn ]+" required>
+    </label><br><br>
+    <label>Codigo Postal:
+      <input type="text" id="cp" pattern="[0-9]+" maxlength="5" required>
+    </label><br><br>
+    <button id="btnGuardar" disabled>Guardar</button>
+  </form>
+
+  <script src="script.js"></script>
+</body>
+</html>
